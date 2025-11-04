@@ -1,0 +1,8 @@
+# Archivos de compilación
+[Oo]bj/
+[Bb]in/
+
+# Archivos de usuario de VS
+.vs/
+*.suo
+*.user
